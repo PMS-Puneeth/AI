@@ -21,13 +21,3 @@ This repository contains Python implementations and screenshots for artificial i
 | `Problem 12` | Alpha-beta pruning |
 
 Each problem folder contains its Python program and, where available, screenshots of the work or its output.
-
-## Running a program
-
-Use Python 3 to run a program from the repository root. For example:
-
-```bash
-python "Problem 1/1WN24CS217_tictactoe.py"
-```
-
-Some programs are interactive and request input in the terminal.
